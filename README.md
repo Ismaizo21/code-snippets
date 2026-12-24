@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Code Snippets - Application de Partage
 
 Une application moderne pour partager et organiser vos snippets de code avec React, TypeScript et Tailwind CSS.
@@ -25,7 +24,7 @@ Une application moderne pour partager et organiser vos snippets de code avec Rea
 
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/code-snippets.git
+git clone https://github.com/Ismaizo21/code-snippets.git
 
 # Installer les dépendances
 npm install
@@ -87,6 +86,3 @@ Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou un
 ## 📄 Licence
 
 MIT License - voir le fichier LICENSE pour plus de détails.
-=======
-# code-snippets
->>>>>>> 73108a82c75384700a39bc702e88327118240614
